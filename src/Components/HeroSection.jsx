@@ -14,7 +14,7 @@ export const HeroSection = () =>{
                                 <span className="text-gradient opacity-0 animate-fade-in-delay-2 ml-2">Goodness</span>
                             </h1>
                             <p className="text-lg md:text-xl text-muted-forground max-w-2xl opacity-0 animate-fade-in-delay-3">
-                                I am Full-Stack Developer with hands-on experience building web and mobile applications using Node.js, 
+                                I am Junior Full-Stack Developer with hands-on experience building web and mobile applications using Node.js, 
                                 Next.js, React, Flutter, and PostgreSQL. Skilled in designing RESTful APIs, implementing secure 
                                 authentication systems, integrating payment gateways, and optimizing user experience.  </p>
                         </div>
