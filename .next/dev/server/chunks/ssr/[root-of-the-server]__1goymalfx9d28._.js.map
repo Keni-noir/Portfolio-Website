@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///D:/Users/Kenny%20World/Portfolio-Project/src/app/page.tsx"],"sourcesContent":["export default function Home() {\r\n  return <div className=\"container pt-32 text-primary text-4xl\">Home</div>;\r\n}"],"names":["Home","className"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBAAO,8OAAC;QAAIC,WAAU;kBAAwC;;;;;;AAChE"}}]
+}
