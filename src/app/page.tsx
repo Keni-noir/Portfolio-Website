@@ -3,30 +3,30 @@ import { cn } from "@/lib/utils";
 
 const timeline = [
   {
-    year: "2023",
-    title: "[Your first project]",
+    stage: "Static pages",
+    title: "[Your first static site]",
     note: "[What you were learning]",
-    highlight: false,
+    reached: true,
   },
   {
-    year: "2024",
-    title: "Phishing detection with machine learning",
-    note: "Final-year project · Random Forest vs Decision Tree",
-    highlight: true,
+    stage: "Frontend",
+    title: "Coinlyy finance tracker",
+    note: "A Flutter app for SMEs · Sep 2025 – Mar 2026",
+    reached: true,
   },
   {
-    year: "2025",
-    title: "[A project from 2025]",
-    note: "[What changed]",
-    highlight: false,
+    stage: "Full stack",
+    title: "Bookstore app, then Kamoky",
+    note: "Express, Prisma and PostgreSQL, then a FullStack Engineer role",
+    reached: true,
   },
   {
-    year: "2026",
-    title: "Kamoky, Liberty., The Crib",
-    note: "A team role plus my own Next.js products",
-    highlight: true,
+    stage: "AI integration",
+    title: "[Your first AI-powered project]",
+    note: "Where I'm heading next",
+    reached: false,
   },
-];
+]; 
 
 const projects = [
   {
@@ -108,13 +108,13 @@ export default function Home() {
           <div className="rounded-[20px] border border-border bg-card p-6 sm:p-8">
             <h2 className="mb-6 text-xl font-bold">How I&apos;ve grown</h2>
 
-            <ol className="ml-1.5 flex flex-col gap-6 border-l-2 border-border pl-6">
+                        <ol className="ml-1.5 flex flex-col gap-6 border-l-2 border-border pl-6">
               {timeline.map((item) => (
-                <li key={item.year} className="relative">
+                <li key={item.stage} className="relative">
                   <span
                     className={cn(
                       "absolute -left-[33px] top-1 h-3 w-3 rounded-full border-2",
-                      item.highlight
+                      item.reached
                         ? "border-primary bg-primary"
                         : "border-border bg-card"
                     )}
@@ -122,15 +122,15 @@ export default function Home() {
                   <div
                     className={cn(
                       "text-[13px] font-semibold",
-                      item.highlight ? "text-primary" : "text-foreground/50"
+                      item.reached ? "text-primary" : "text-foreground/50"
                     )}
                   >
-                    {item.year}
+                    {item.stage}
                   </div>
                   <div
                     className={cn(
                       "text-base",
-                      item.highlight ? "font-medium" : "text-foreground/70"
+                      item.reached ? "font-medium" : "text-foreground/70"
                     )}
                   >
                     {item.title}

@@ -13,28 +13,28 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$
 ;
 const timeline = [
     {
-        year: "2023",
-        title: "[Your first project]",
+        stage: "Static pages",
+        title: "[Your first static site]",
         note: "[What you were learning]",
-        highlight: false
+        reached: true
     },
     {
-        year: "2024",
-        title: "Phishing detection with machine learning",
-        note: "Final-year project · Random Forest vs Decision Tree",
-        highlight: true
+        stage: "Frontend",
+        title: "Coinlyy finance tracker",
+        note: "A Flutter app for SMEs · Sep 2025 – Mar 2026",
+        reached: true
     },
     {
-        year: "2025",
-        title: "[A project from 2025]",
-        note: "[What changed]",
-        highlight: false
+        stage: "Full stack",
+        title: "Bookstore app, then Kamoky",
+        note: "Express, Prisma and PostgreSQL, then a FullStack Engineer role",
+        reached: true
     },
     {
-        year: "2026",
-        title: "Kamoky, Liberty., The Crib",
-        note: "A team role plus my own Next.js products",
-        highlight: true
+        stage: "AI integration",
+        title: "[Your first AI-powered project]",
+        note: "Where I'm heading next",
+        reached: false
     }
 ];
 const projects = [
@@ -168,22 +168,22 @@ function Home() {
                                             className: "relative",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("absolute -left-[33px] top-1 h-3 w-3 rounded-full border-2", item.highlight ? "border-primary bg-primary" : "border-border bg-card")
+                                                    className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("absolute -left-[33px] top-1 h-3 w-3 rounded-full border-2", item.reached ? "border-primary bg-primary" : "border-border bg-card")
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/page.tsx",
                                                     lineNumber: 114,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("text-[13px] font-semibold", item.highlight ? "text-primary" : "text-foreground/50"),
-                                                    children: item.year
+                                                    className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("text-[13px] font-semibold", item.reached ? "text-primary" : "text-foreground/50"),
+                                                    children: item.stage
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/page.tsx",
                                                     lineNumber: 122,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("text-base", item.highlight ? "font-medium" : "text-foreground/70"),
+                                                    className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["cn"])("text-base", item.reached ? "font-medium" : "text-foreground/70"),
                                                     children: item.title
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/page.tsx",
@@ -199,7 +199,7 @@ function Home() {
                                                     columnNumber: 19
                                                 }, this)
                                             ]
-                                        }, item.year, true, {
+                                        }, item.stage, true, {
                                             fileName: "[project]/src/app/page.tsx",
                                             lineNumber: 113,
                                             columnNumber: 17
@@ -207,7 +207,7 @@ function Home() {
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/page.tsx",
                                     lineNumber: 111,
-                                    columnNumber: 13
+                                    columnNumber: 25
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                     href: "/experience",

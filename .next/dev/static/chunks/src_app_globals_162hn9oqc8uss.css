@@ -89,6 +89,7 @@
     --container-md: 28rem;
     --container-lg: 32rem;
     --container-2xl: 42rem;
+    --container-3xl: 48rem;
     --container-5xl: 64rem;
     --text-xs: .75rem;
     --text-xs--line-height: calc(1 / .75);
@@ -463,6 +464,10 @@
     position: relative;
   }
 
+  .static {
+    position: static;
+  }
+
   .inset-0 {
     inset: 0;
   }
@@ -565,6 +570,10 @@
     margin-top: var(--spacing);
   }
 
+  .mt-2 {
+    margin-top: calc(var(--spacing) * 2);
+  }
+
   .mt-4 {
     margin-top: calc(var(--spacing) * 4);
   }
@@ -631,6 +640,10 @@
 
   .ml-2 {
     margin-left: calc(var(--spacing) * 2);
+  }
+
+  .ml-5 {
+    margin-left: calc(var(--spacing) * 5);
   }
 
   .block {
@@ -761,6 +774,10 @@
     max-width: var(--container-2xl);
   }
 
+  .max-w-3xl {
+    max-width: var(--container-3xl);
+  }
+
   .max-w-5xl {
     max-width: var(--container-5xl);
   }
@@ -836,6 +853,10 @@
 
   .scroll-mt-24 {
     scroll-margin-top: calc(var(--spacing) * 24);
+  }
+
+  .list-disc {
+    list-style-type: disc;
   }
 
   .grid-cols-1 {
@@ -916,6 +937,12 @@
 
   .gap-12 {
     gap: calc(var(--spacing) * 12);
+  }
+
+  :where(.space-y-2 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 2) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 2) * calc(1 - var(--tw-space-y-reverse)));
   }
 
   :where(.space-y-4 > :not(:last-child)) {
@@ -1495,6 +1522,46 @@
     color: var(--color-red-300);
   }
 
+  .marker\:text-foreground\/40 ::marker {
+    color: color-mix(in srgb, hsl(var(--foreground)) 40%, transparent);
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .marker\:text-foreground\/40 ::marker {
+      color: color-mix(in oklab, var(--color-foreground) 40%, transparent);
+    }
+  }
+
+  .marker\:text-foreground\/40::marker {
+    color: color-mix(in srgb, hsl(var(--foreground)) 40%, transparent);
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .marker\:text-foreground\/40::marker {
+      color: color-mix(in oklab, var(--color-foreground) 40%, transparent);
+    }
+  }
+
+  .marker\:text-foreground\/40 ::-webkit-details-marker {
+    color: color-mix(in srgb, hsl(var(--foreground)) 40%, transparent);
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .marker\:text-foreground\/40 ::-webkit-details-marker {
+      color: color-mix(in oklab, var(--color-foreground) 40%, transparent);
+    }
+  }
+
+  .marker\:text-foreground\/40::-webkit-details-marker {
+    color: color-mix(in srgb, hsl(var(--foreground)) 40%, transparent);
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .marker\:text-foreground\/40::-webkit-details-marker {
+      color: color-mix(in oklab, var(--color-foreground) 40%, transparent);
+    }
+  }
+
   .last\:border-b:last-child {
     border-bottom-style: var(--tw-border-style);
     border-bottom-width: 1px;
@@ -1688,6 +1755,10 @@
       line-height: var(--tw-leading, var(--text-xl--line-height));
     }
 
+    .sm\:text-\[22px\] {
+      font-size: 22px;
+    }
+
     .sm\:text-\[32px\] {
       font-size: 32px;
     }
@@ -1780,6 +1851,14 @@
   }
 
   @media (min-width: 64rem) {
+    .lg\:sticky {
+      position: sticky;
+    }
+
+    .lg\:top-28 {
+      top: calc(var(--spacing) * 28);
+    }
+
     .lg\:max-w-lg {
       max-width: var(--container-lg);
     }
@@ -1796,12 +1875,20 @@
       grid-template-columns: 1.4fr 1fr;
     }
 
+    .lg\:grid-cols-\[1fr_320px\] {
+      grid-template-columns: 1fr 320px;
+    }
+
     .lg\:gap-12 {
       gap: calc(var(--spacing) * 12);
     }
 
     .lg\:gap-14 {
       gap: calc(var(--spacing) * 14);
+    }
+
+    .lg\:self-start {
+      align-self: flex-start;
     }
 
     .lg\:text-\[56px\] {
