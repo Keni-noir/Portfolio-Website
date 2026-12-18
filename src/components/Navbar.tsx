@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Download, Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { ThemeToggle } from "@/components/Themetoggle";
 
 const navItems = [
   { name: "Home", href: "/" },
@@ -61,6 +62,7 @@ export const Navbar = () => {
         {/* Desktop right side */}
         <div className="hidden md:flex md:flex-1 items-center justify-end gap-3">
           {/* ThemeToggle goes here once we migrate it */}
+          <ThemeToggle />
           <a
             href="/Goodness-Ajayi-CV.pdf"
             download
