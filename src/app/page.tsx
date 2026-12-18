@@ -224,6 +224,25 @@ export default function Home() {
           </div>
         </section>
       )}
+            {/* Closing call to action */}
+      <section className="container pt-14 pb-10">
+        <div className="flex flex-col gap-6 rounded-3xl border border-border bg-card p-8 sm:p-12 md:flex-row md:items-center md:justify-between">
+          <div className="flex flex-col gap-3">
+            <h2 className="text-3xl font-bold sm:text-4xl">
+              Let&apos;s build something.
+            </h2>
+            <p className="text-foreground/70">
+              Open to roles where AI and software engineering overlap.
+            </p>
+          </div>
+          <Link
+            href="/about"
+            className="inline-flex h-12 items-center self-start rounded-xl bg-primary px-6 font-semibold text-primary-foreground hover:brightness-110 md:self-center"
+          >
+            Get in touch
+          </Link>
+        </div>
+      </section>
     </main>
   );
 }
