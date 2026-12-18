@@ -28,6 +28,39 @@ const timeline = [
   },
 ];
 
+const projects = [
+  {
+    year: "2026",
+    name: "Liberty.",
+    description:
+      "A legal-literacy web app that explains Nigerian law in plain language.",
+    tags: ["Next.js"],
+  },
+  {
+    year: "2026 · Apr–Nov",
+    name: "Kamoky",
+    description:
+      "A discovery platform connecting diaspora communities with local ethnic businesses and cultural experiences.",
+    tags: ["Frontend", "Team project"],
+  },
+  {
+    year: "2026",
+    name: "The Crib",
+    description:
+      "A household management PWA with a fairness-weighted chore rotation.",
+    tags: ["PWA"],
+  },
+];
+
+type Post = {
+  slug: string;
+  title: string;
+  category: string;
+};
+
+// No posts yet. When you publish one, it goes in here (later, MDX will fill this for us).
+const posts: Post[] = [];
+
 export default function Home() {
   return (
     <main>
@@ -118,6 +151,79 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Selected work */}
+      <section className="container py-14">
+        <div className="mb-7 flex flex-wrap items-baseline justify-between gap-3">
+          <h2 className="text-2xl font-bold sm:text-[32px]">Selected work</h2>
+          <Link
+            href="/projects"
+            className="py-3 text-[15px] text-foreground/70 hover:text-foreground"
+          >
+            All projects →
+          </Link>
+        </div>
+
+        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {projects.map((project) => (
+            <Link
+              key={project.name}
+              href="/projects"
+              className="flex flex-col gap-3 rounded-2xl border border-border bg-card p-6 transition-colors hover:border-foreground/30 sm:p-7"
+            >
+              <div className="text-[13px] font-semibold uppercase tracking-[0.08em] text-primary">
+                {project.year}
+              </div>
+              <div className="text-2xl font-bold">{project.name}</div>
+              <p className="text-[15px] leading-relaxed text-foreground/70">
+                {project.description}
+              </p>
+              <div className="mt-1 flex flex-wrap gap-2">
+                {project.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="rounded-full bg-foreground/10 px-2.5 py-1 text-xs text-foreground/80"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* From the blog: only shows when there is at least one post */}
+      {posts.length > 0 && (
+        <section className="container py-14">
+          <div className="mb-3 flex flex-wrap items-baseline justify-between gap-3">
+            <h2 className="text-2xl font-bold sm:text-[32px]">From the blog</h2>
+            <Link
+              href="/blog"
+              className="py-3 text-[15px] text-foreground/70 hover:text-foreground"
+            >
+              All posts →
+            </Link>
+          </div>
+
+          <div className="flex flex-col">
+            {posts.slice(0, 3).map((post) => (
+              <Link
+                key={post.slug}
+                href={`/blog/${post.slug}`}
+                className="flex flex-wrap items-center justify-between gap-3 border-t border-border py-5 last:border-b hover:text-primary"
+              >
+                <span className="text-lg font-medium sm:text-xl">
+                  {post.title}
+                </span>
+                <span className="rounded-full bg-foreground/10 px-2.5 py-1 text-xs">
+                  {post.category}
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
     </main>
   );
 }
