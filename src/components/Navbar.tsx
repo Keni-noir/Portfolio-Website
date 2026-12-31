@@ -94,7 +94,7 @@ export const Navbar = () => {
                 {item.name}
               </Link>
             ))}
-            <a href="/Goodness-Ajayi-CV.pdf" download className="cosmic-button">
+            <a href="/GOODNESS-KEHINDE-AJAYI-CV.pdf" download className="cosmic-button">
               Download CV
             </a>
           </div>

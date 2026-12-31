@@ -447,11 +447,11 @@ function ContactForm() {
         e.preventDefault();
         setStatus("sending");
         try {
-            await __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$emailjs$2f$browser$2f$es$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].send(process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID, process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID, {
+            await __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$emailjs$2f$browser$2f$es$2f$index$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].send(("TURBOPACK compile-time value", "service_n9i4zts"), ("TURBOPACK compile-time value", "template_vhhzhia"), {
                 name,
                 email,
                 message
-            }, process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY);
+            }, ("TURBOPACK compile-time value", "zvubO5c6_-0IuKo5L"));
             setName("");
             setEmail("");
             setMessage("");

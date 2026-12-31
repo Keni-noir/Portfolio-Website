@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///D:/Users/Kenny%20World/Portfolio-Project/src/app/projects/page.tsx"],"sourcesContent":["export default function About() {\r\n  return <div className=\"container pt-32\">Projects</div>;\r\n}"],"names":["About","className"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBAAO,8OAAC;QAAIC,WAAU;kBAAkB;;;;;;AAC1C"}}]
-}
