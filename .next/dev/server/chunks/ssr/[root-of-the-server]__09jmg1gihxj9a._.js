@@ -35,25 +35,6 @@ const entries = [
         grew: "[one line]"
     },
     {
-        year: "2025–26",
-        type: "Independent · Oct 2025–Apr 2026",
-        title: "Full-stack and e-commerce projects",
-        summary: "Products I built on my own: an e-commerce site with Stripe payments, a static-to-Next.js migration, a bookstore app, a banking demo and a law firm website.",
-        tags: [
-            "Next.js",
-            "Express.js",
-            "PostgreSQL",
-            "Prisma",
-            "JWT",
-            "Stripe"
-        ],
-        grew: "[one line]",
-        link: {
-            href: "/projects",
-            label: "See the projects →"
-        }
-    },
-    {
         year: "2025",
         type: "Work · Sep 2025–Mar 2026",
         title: "Frontend Application Developer, Coinlyy",
@@ -120,7 +101,7 @@ function ExperiencePage() {
                         children: "Experience"
                     }, void 0, false, {
                         fileName: "[project]/src/app/experience/page.tsx",
-                        lineNumber: 96,
+                        lineNumber: 86,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
@@ -128,7 +109,7 @@ function ExperiencePage() {
                         children: "My path so far, year by year."
                     }, void 0, false, {
                         fileName: "[project]/src/app/experience/page.tsx",
-                        lineNumber: 99,
+                        lineNumber: 89,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -136,13 +117,13 @@ function ExperiencePage() {
                         children: "The roles, studies and projects that shaped how I build."
                     }, void 0, false, {
                         fileName: "[project]/src/app/experience/page.tsx",
-                        lineNumber: 102,
+                        lineNumber: 92,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/experience/page.tsx",
-                lineNumber: 95,
+                lineNumber: 85,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -157,7 +138,7 @@ function ExperiencePage() {
                                         className: "absolute -left-[33px] top-2 h-3 w-3 rounded-full bg-primary"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/experience/page.tsx",
-                                        lineNumber: 112,
+                                        lineNumber: 102,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -168,7 +149,7 @@ function ExperiencePage() {
                                                 children: entry.year
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/experience/page.tsx",
-                                                lineNumber: 115,
+                                                lineNumber: 105,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -176,13 +157,13 @@ function ExperiencePage() {
                                                 children: entry.type
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/experience/page.tsx",
-                                                lineNumber: 118,
+                                                lineNumber: 108,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/experience/page.tsx",
-                                        lineNumber: 114,
+                                        lineNumber: 104,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -193,7 +174,7 @@ function ExperiencePage() {
                                                 children: entry.title
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/experience/page.tsx",
-                                                lineNumber: 124,
+                                                lineNumber: 114,
                                                 columnNumber: 17
                                             }, this),
                                             entry.summary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -201,7 +182,7 @@ function ExperiencePage() {
                                                 children: entry.summary
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/experience/page.tsx",
-                                                lineNumber: 129,
+                                                lineNumber: 119,
                                                 columnNumber: 19
                                             }, this),
                                             entry.bullets && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -210,12 +191,12 @@ function ExperiencePage() {
                                                         children: bullet
                                                     }, bullet, false, {
                                                         fileName: "[project]/src/app/experience/page.tsx",
-                                                        lineNumber: 137,
+                                                        lineNumber: 127,
                                                         columnNumber: 23
                                                     }, this))
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/experience/page.tsx",
-                                                lineNumber: 135,
+                                                lineNumber: 125,
                                                 columnNumber: 19
                                             }, this),
                                             entry.tags && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -225,12 +206,12 @@ function ExperiencePage() {
                                                         children: tag
                                                     }, tag, false, {
                                                         fileName: "[project]/src/app/experience/page.tsx",
-                                                        lineNumber: 145,
+                                                        lineNumber: 135,
                                                         columnNumber: 23
                                                     }, this))
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/experience/page.tsx",
-                                                lineNumber: 143,
+                                                lineNumber: 133,
                                                 columnNumber: 19
                                             }, this),
                                             entry.grew && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -241,7 +222,7 @@ function ExperiencePage() {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/experience/page.tsx",
-                                                lineNumber: 156,
+                                                lineNumber: 146,
                                                 columnNumber: 19
                                             }, this),
                                             entry.link && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
@@ -250,24 +231,24 @@ function ExperiencePage() {
                                                 children: entry.link.label
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/experience/page.tsx",
-                                                lineNumber: 162,
+                                                lineNumber: 152,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/experience/page.tsx",
-                                        lineNumber: 123,
+                                        lineNumber: 113,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, entry.title, true, {
                                 fileName: "[project]/src/app/experience/page.tsx",
-                                lineNumber: 111,
+                                lineNumber: 101,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/experience/page.tsx",
-                        lineNumber: 109,
+                        lineNumber: 99,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("aside", {
@@ -280,7 +261,7 @@ function ExperiencePage() {
                                     children: "My CV"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/experience/page.tsx",
-                                    lineNumber: 177,
+                                    lineNumber: 167,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -288,7 +269,7 @@ function ExperiencePage() {
                                     children: "The full details of my roles, education and skills, as a PDF."
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/experience/page.tsx",
-                                    lineNumber: 178,
+                                    lineNumber: 168,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -300,37 +281,37 @@ function ExperiencePage() {
                                             className: "h-4 w-4"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/experience/page.tsx",
-                                            lineNumber: 186,
+                                            lineNumber: 176,
                                             columnNumber: 15
                                         }, this),
                                         "Download CV (PDF)"
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/experience/page.tsx",
-                                    lineNumber: 181,
+                                    lineNumber: 171,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/experience/page.tsx",
-                            lineNumber: 176,
+                            lineNumber: 166,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/experience/page.tsx",
-                        lineNumber: 175,
+                        lineNumber: 165,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/experience/page.tsx",
-                lineNumber: 107,
+                lineNumber: 97,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/experience/page.tsx",
-        lineNumber: 93,
+        lineNumber: 83,
         columnNumber: 5
     }, this);
 }

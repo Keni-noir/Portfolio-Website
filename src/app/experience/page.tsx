@@ -31,16 +31,6 @@ const entries: Entry[] = [
     grew: "[one line]",
   },
   {
-    year: "2025–26",
-    type: "Independent · Oct 2025–Apr 2026",
-    title: "Full-stack and e-commerce projects",
-    summary:
-      "Products I built on my own: an e-commerce site with Stripe payments, a static-to-Next.js migration, a bookstore app, a banking demo and a law firm website.",
-    tags: ["Next.js", "Express.js", "PostgreSQL", "Prisma", "JWT", "Stripe"],
-    grew: "[one line]",
-    link: { href: "/projects", label: "See the projects →" },
-  },
-  {
     year: "2025",
     type: "Work · Sep 2025–Mar 2026",
     title: "Frontend Application Developer, Coinlyy",

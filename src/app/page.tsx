@@ -3,28 +3,28 @@ import { cn } from "@/lib/utils";
 
 const timeline = [
   {
-    stage: "Static pages",
+    stage: "Static pages and sections",
     title: "[Your first static site]",
     note: "[What you were learning]",
     reached: true,
   },
   {
-    stage: "Frontend",
-    title: "Coinlyy finance tracker",
+    stage: "Frontend Projects",
+    title: "Coinlyy finance tracker, ",
     note: "A Flutter app for SMEs · Sep 2025 – Mar 2026",
     reached: true,
   },
   {
-    stage: "Full stack",
-    title: "Bookstore app, then Kamoky",
+    stage: "Full-stack Projects",
+    title: "Bookstore app, Kamoky, The Crib",
     note: "Express, Prisma and PostgreSQL, then a FullStack Engineer role",
     reached: true,
   },
   {
-    stage: "AI integration",
-    title: "[Your first AI-powered project]",
-    note: "Where I'm heading next",
-    reached: false,
+    stage: "AI integration and Software Engineering",
+    title: "Liberty",
+    note: "Heading towards Data Structure and Algorithms",
+    reached: true,
   },
 ]; 
 
@@ -80,8 +80,8 @@ export default function Home() {
 
             <p className="max-w-lg text-lg leading-relaxed text-foreground/70">
               Three years of frontend-focused, full-stack work across React,
-              Next.js and TypeScript. Now looking for roles where AI and
-              software engineering overlap.
+              Next.js and TypeScript. Now looking for roles AI Automation and
+              Software Engineering.
             </p>
 
             <div className="flex flex-wrap gap-3">
@@ -141,13 +141,6 @@ export default function Home() {
                 </li>
               ))}
             </ol>
-
-            <Link
-              href="/experience"
-              className="mt-6 inline-block text-sm font-medium text-primary"
-            >
-              See the full timeline →
-            </Link>
           </div>
         </div>
       </section>
@@ -156,6 +149,7 @@ export default function Home() {
       <section className="container py-14">
         <div className="mb-7 flex flex-wrap items-baseline justify-between gap-3">
           <h2 className="text-2xl font-bold sm:text-[32px]">Selected work</h2>
+          <h2 className="text-xl font-smei-bold sm:text-[18px]">Below are some of my recent and live projects</h2>
           <Link
             href="/projects"
             className="py-3 text-[15px] text-foreground/70 hover:text-foreground"

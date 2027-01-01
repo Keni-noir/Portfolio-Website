@@ -29,18 +29,12 @@ export default function AboutPage() {
               Hi, I&apos;m Goodness.
             </h1>
             <p className="max-w-2xl text-lg leading-relaxed text-foreground/70">
-              I&apos;m a full-stack developer based in Lagos, Nigeria, with a
-              frontend focus and three years of experience across personal and
-              corporate projects.
-            </p>
+              I'm a full-stack developer based in Lagos, Nigeria, with three years of experience building web and mobile products across personal, freelance and team settings. 
+              My strongest work is on the frontend, in React, Next.js, TypeScript and Tailwind CSS. I'm also comfortable on the backend with Node.js, NestJS, Prisma and Supabase.
+             </p>
             <p className="max-w-2xl text-lg leading-relaxed text-foreground/70">
-              I studied Computer Science at Redeemer&apos;s University and
-              graduated in 2024. My final-year project compared two
-              machine-learning models for phishing detection, and I&apos;m now
-              looking for roles where AI and software engineering overlap.
-            </p>
-            <p className="max-w-2xl text-lg leading-relaxed text-foreground/70">
-              [A line about what you enjoy outside of code]
+               Most recently I was a FullStack Engineer at Kamoky, a platform connecting diaspora communities with local ethnic businesses. I turned Figma designs into production pages in Next.js, integrated a business search API with location autocomplete, connected Sanity CMS so the team could publish content without code changes, and built server-side API routes. I also improved performance, accessibility and SEO through Lighthouse audits. Before that I built Coinlyy, a Flutter finance app for small businesses, and delivered client sites including a law-firm website with a CMS-managed news section.
+              I studied Computer Science at Redeemer's University and graduated in 2024 with a Second Class Upper
             </p>
           </div>
 
